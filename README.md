@@ -178,9 +178,6 @@ Through this project, I am developing practical knowledge of:
 
 This project is conducted in a controlled virtual machine environment for educational purposes. Network traffic is captured and analyzed only on systems and networks where I have authorization.
 
-Sensitive information such as internal hostnames, IP addresses, credentials, and personal data should be removed before publishing packet captures.
-
----
 
 **Project Status:** In Progress
 
